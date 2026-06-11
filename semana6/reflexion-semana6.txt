@@ -1,0 +1,10 @@
+Es importante que las plataformas tecnológicas puedan recibir reportes o información de los ciudadanos de forma estructurada 
+porque esto permite organizar, clasificar y analizar los datos de manera eficiente. Cuando la información se recopila mediante 
+formularios o campos definidos, se reduce el riesgo de errores, se facilita su procesamiento y se agiliza la toma de decisiones.
+
+Además, los datos estructurados ayudan a identificar tendencias, necesidades y problemas recurrentes en una comunidad. 
+Por ejemplo, si una alcaldía recibe reportes ciudadanos sobre daños en vías públicas mediante una plataforma digital, la información 
+organizada por ubicación, tipo de daño y fecha permite priorizar las reparaciones y asignar mejor los recursos.
+
+En resumen, la información estructurada mejora la calidad de los datos, optimiza la gestión pública y facilita que las entidades 
+respondan de manera más rápida y efectiva a las necesidades de los ciudadanos.

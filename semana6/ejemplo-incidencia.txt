@@ -1,0 +1,5 @@
+{
+    "mensaje": "Incidencia registrada",
+    "tipo": "Alerta del Sistema de Recolección de Basura Municipal",
+    "descripcion": "Informamos que a partir del 01 de julio de 2026, la empresa de recolección de residuos solidos cambiará las frecuencias de recolección y éstas fechas serán informadas por los medios radiales de la comunidad."
+}

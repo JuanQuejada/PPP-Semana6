@@ -1,0 +1,10 @@
+Al realizar el proceso con la extensión Postman, se agrega la URL
+http://localhost:3000/registro, y el método JSON además de incluir
+el codigo en el raw, la respuesta que se recibe del servidor es la
+siguiente:
+
+{
+    "estado": "Datos recibidos correctamente",
+    "nombre": "Maria",
+    "mensaje": "Hola comunidad, esta es una prueba del funcionamiento del servidor"
+}
